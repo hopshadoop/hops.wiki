@@ -7,7 +7,18 @@ Because HopsFS uses a database as the backend it can lock only the data it needs
 In HopsFS every operation is handled in a transaction `HopsTransactionalRequestHandler` wraps the original Apache HDFS code to allow it to use the database as metadata store, instead of in-memory data structures.
 
 ```java
+// This is an example from create file
+new HopsTransactionalRequestHandler(HDFSOperationType.START_FILE, src) {
+  @Override
+  public void acquireLock(TransactionLocks locks) throws IOException {
+    // ...
+  }
 
+  @Override
+  public Object performTask() throws IOException {
+    // ..
+  }
+}.handle(this);
 ```
 
 To increase scalability and reduce the number of round-trips to the database, every operation in the filesystem transparently manipulates a copy of the appropriate tables that is maintained by the `EntityManager ??? TODO: check if in TransactionHandler`.
