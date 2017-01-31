@@ -1,4 +1,4 @@
-These are the database tables where HopsFS metadata is stored.
+HopsFS uses a distributed in-memory database for storing filesystem metadata. Following is a grouped list of metadata tables maintained by the system.
 
 ##Blocks
 
