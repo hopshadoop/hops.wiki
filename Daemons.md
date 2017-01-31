@@ -1,5 +1,5 @@
 ## Index
 * [[LeaseManager | Daemon: LeaseManager]]
 * [[ErasureCodingManager | Daemon: ErasureCodingManager]]
-* [[HertbeatManager | Daemon: HertbeatManager]]
+* [[HeartbeatManager | Daemon: HeartbeatManager]]
 * [[ReplicationMonitor | Daemon: ReplicationMonitor]]
