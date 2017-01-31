@@ -1,5 +1,5 @@
 ## Index
-* [[LeaseManager | LeaseManager]]
-* [[ErasureCodingManager | ErasureCodingManager]]
-* [[HertbeatManager | HertbeatManager]]
-* [[ReplicationMonitor | ReplicationMonitor]]
+* [[LeaseManager | Daemon: LeaseManager]]
+* [[ErasureCodingManager | Daemon: ErasureCodingManager]]
+* [[HertbeatManager | Daemon: HertbeatManager]]
+* [[ReplicationMonitor | Daemon: ReplicationMonitor]]
