@@ -1,4 +1,3 @@
-# Create Operation
 The create file operation creates the metadata for a new file on the _Namenode_. The create operation returns a stream where data can be written. To operate on any file, the _Namenode_ requires the client to hold a lease (basically a lock). The create file operations also takes care of acquiring said lease from the _Namenode_ and renews it at regular intervals.
 
 ```java
@@ -26,5 +25,5 @@ On the _Namenode_ the RPC call is handled by `NamenodeRpcServer.create`. This me
 * INode table, locks the row corresponding to the file and its parent (`WRITE_ON_TARGET_AND_PARENT`).
 * Block table `BlockLock` (lock all blocks??)
 * Lease table, just the row corresponding to the current client (holder).
-* Lease path, not a real lock (READ_COMMITTED) [just to load data in the context?]
+* Lease path, not a real lock (READ_COMMITTED)
 * Block replica (RE), block corrupt replica (CR), block excess replica (ER), block under replicated (UR), block replica under construction (UC), pending blocks (PE), invalidated block (IV)
