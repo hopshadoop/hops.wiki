@@ -6,5 +6,5 @@ This guide is intended for prospective contributors of HopsFS and as such it aim
 ## Index
 * [[Introduction to HopsFS | Introduction]]
 * [[Operations| Operations]]
-* [[Metadata database tables| Datastructures]]
+* [[Data Structures| Data Structures]]
 * [[Daemons| Daemons]]
